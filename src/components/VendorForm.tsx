@@ -607,9 +607,9 @@ const emptyForm: Vendor = {
 
 type Errors = Partial<Record<keyof Vendor, string>>;
 
-const REQUIRED: (keyof Vendor)[] = [
-  "VendorName", "Email", "PhoneNumber", "GstNumber", "PanNumber", "CompanyCode", "Address", "Status",
-];
+// const REQUIRED: (keyof Vendor)[] = [
+//   "VendorName", "Email", "PhoneNumber", "GstNumber", "PanNumber", "CompanyCode", "Address", "Status",
+// ];
 
 function validate(form: Vendor): Errors {
   const errors: Errors = {};
